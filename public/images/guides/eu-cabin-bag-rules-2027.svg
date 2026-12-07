@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 840" width="1920" height="840">
+  <rect width="1920" height="840" fill="#faf6ec"/>
+  <g font-family="Poppins, 'Arial Black', Arial, Helvetica, sans-serif" fill="#15161a" text-anchor="middle">
+    <text x="960" y="170" font-size="56" font-weight="800" textLength="1080" lengthAdjust="spacingAndGlyphs">EU CABIN BAG RULES FROM 23 OCT 2027</text>
+  </g>
+  <g stroke="#15161a" stroke-width="7" stroke-linejoin="round">
+    <!-- personal item -->
+    <rect x="480" y="432" width="230" height="170" fill="#15161a" stroke="none"/>
+    <polygon points="470,420 515,375 745,375 700,420" fill="#f8dc82"/>
+    <polygon points="700,420 745,375 745,545 700,590" fill="#c9a539"/>
+    <rect x="470" y="420" width="230" height="170" fill="#f4c945"/>
+    <rect x="579" y="389" width="56" height="18" rx="9" fill="none" stroke-width="6"/>
+    <!-- cabin bag -->
+    <rect x="1160" y="362" width="230" height="240" fill="#15161a" stroke="none"/>
+    <polygon points="1150,350 1200,300 1430,300 1380,350" fill="#789bf0"/>
+    <polygon points="1380,350 1430,300 1430,540 1380,590" fill="#234bbe"/>
+    <rect x="1150" y="350" width="230" height="240" fill="#2b5ce6"/>
+    <rect x="1262" y="316" width="56" height="18" rx="9" fill="none" stroke-width="6"/>
+  </g>
+  <!-- stickers -->
+  <g stroke="#15161a" stroke-width="5">
+    <rect x="574" y="308" width="120" height="56" rx="28" fill="#15161a"/>
+    <rect x="568" y="302" width="120" height="56" rx="28" fill="#f0634a"/>
+    <rect x="1088" y="218" width="400" height="56" rx="28" fill="#15161a"/>
+    <rect x="1082" y="212" width="400" height="56" rx="28" fill="#f4c945"/>
+  </g>
+  <g font-family="Poppins, 'Arial Black', Arial, Helvetica, sans-serif" fill="#15161a" text-anchor="middle" font-weight="800">
+    <text x="628" y="342" font-size="32">FREE</text>
+    <text x="1282" y="252" font-size="32" textLength="330" lengthAdjust="spacingAndGlyphs">IN THE DEFAULT FARE</text>
+    <text x="605" y="680" font-size="42">Personal item</text>
+    <text x="1282" y="680" font-size="42">Cabin bag</text>
+  </g>
+  <g font-family="Poppins, Arial, Helvetica, sans-serif" fill="#15161a" text-anchor="middle" font-weight="500" font-size="28">
+    <text x="605" y="728">40 × 30 × 15 cm or fits under the seat</text>
+    <text x="1282" y="728">Size set by each airline</text>
+  </g>
+</svg>
