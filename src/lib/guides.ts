@@ -145,6 +145,17 @@ export const GUIDES: GuideMeta[] = [
       "A personal item is not one standard size. Checked on the airlines' own sites, the free under-seat bag ranges from 40 x 30 x 15 cm to 45 x 36 x 20 cm — about 80% more volume.",
   },
   {
+    href: "/guides/eu-cabin-bag-rules-2027",
+    title: "EU cabin bag rules from 2027",
+    blurb: "What Regulation (EU) 2026/2202 actually makes free from 23 October 2027, and what stays up to the airlines.",
+    chip: "Explainer",
+    chipColor: "sky",
+    img: "/images/guides/eu-cabin-bag-rules-2027.svg",
+    updated: "December 2026",
+    quickAnswer:
+      "From 23 October 2027 a 40 x 30 x 15 cm personal item is free on flights from the EU, and fares must show a cabin bag by default. Airlines still set the cabin-bag size.",
+  },
+  {
     href: "/guides/personal-item-size-by-airline",
     title: "Personal item size by airline",
     blurb: "Free under-seat bag limits for 17 European airlines, from 40 x 30 x 15 cm to easyJet's 45 x 36 x 20 cm.",
@@ -719,13 +730,13 @@ export const GUIDES: GuideMeta[] = [
   {
     href: "/guides/jetstar-baggage-allowance",
     title: "Jetstar baggage allowance",
-    blurb: "Carry-on rules on Jetstar Airways flights are changing from February 2, 2027.",
+    blurb: "From February 2, 2027, Jetstar Airways' cheapest fares include only a 40 x 30 x 20 cm underseat bag.",
     chip: "Airline guide",
     chipColor: "sun",
     img: "/images/guides/jetstar-baggage-allowance.jpg",
-    updated: "September 2026",
+    updated: "December 2026",
     quickAnswer:
-      "Jetstar's Starter fare currently includes just 7kg of carry-on across two items -- and its carry-on rules are already set to change from February 2, 2027.",
+      "From February 2, 2027, Jetstar Airways fares include one 40 x 30 x 20 cm underseat bag. An overhead bag (56 x 36 x 23 cm) is a paid upgrade, and the 7 kg limit becomes 10 kg per item.",
   },
 ];
 
