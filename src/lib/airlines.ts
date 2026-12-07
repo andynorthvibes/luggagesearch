@@ -553,8 +553,9 @@ export const AIRLINES: AirlineLimit[] = [
     measurement: "dimensions",
     maxCm: [56, 36, 23],
     maxWeightKg: 7,
-    weightNote: "7 kg is the combined weight of the main bag and small item together.",
+    weightNote: "7 kg is the combined weight of the main bag and small item together. From 2 Feb 2027 on Jetstar Airways (JQ) flights, only a 40x30x20cm underseat bag is included; this overhead bag becomes a paid upgrade (10 kg per item).",
     source: "jetstar.com",
+    verifiedOn: "2026-12-07",
   },
 ];
 
