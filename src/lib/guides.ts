@@ -466,13 +466,13 @@ export const GUIDES: GuideMeta[] = [
   {
     href: "/guides/ana-baggage-allowance",
     title: "ANA baggage allowance",
-    blurb: "Domestic Japan flights switch to a more generous system on May 19, 2026.",
+    blurb: "10 kg of cabin baggage in total, and up to two 23 kg checked bags, now on domestic Japan flights too.",
     chip: "Airline guide",
     chipColor: "sun",
     img: "/images/guides/ana-baggage-allowance.jpg",
-    updated: "September 2026",
+    updated: "December 2026",
     quickAnswer:
-      "ANA's domestic Japan flights switch from weight-based to piece-based checked baggage on May 19, 2026 -- and only ever charges the higher of two possible fees.",
+      "ANA allows 10 kg of cabin baggage in total (55 x 40 x 25 cm). Economy includes up to 2 checked bags of 23 kg, now on domestic Japan flights too, depending on fare.",
   },
   {
     href: "/guides/jet2-baggage-allowance",
