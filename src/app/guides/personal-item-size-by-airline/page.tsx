@@ -122,7 +122,9 @@ export default function PersonalItemSizeByAirline() {
       <h2>Which bag to buy</h2>
       <p>
         If you fly many different airlines, a soft backpack or tote no bigger than <strong>40 x 30 x 15 cm</strong>{" "}
-        is the only size that fits every free allowance in the table. If you mostly fly the budget airlines, a
+        is the only size that fits every free allowance in the table. It is also the size the EU will guarantee
+        free on every flight from an EU airport from 23 October 2027 (see{" "}
+        <Link href="/guides/eu-cabin-bag-rules-2027">EU cabin bag rules from 2027</Link>). If you mostly fly the budget airlines, a
         40 x 30 x 20 cm bag gives you a third more space and still works on Ryanair, Wizz Air, Vueling, Transavia,
         Norwegian, Jet2, Eurowings and easyJet.
       </p>
