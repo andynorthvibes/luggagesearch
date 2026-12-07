@@ -4,9 +4,9 @@ import GuideArticle from "@/components/GuideArticle";
 import AmazonPicks from "@/components/AmazonPicks";
 
 export const metadata: Metadata = {
-  title: "Samsonite vs Delsey: Which Brand Is Better?",
+  title: "Delsey Paris vs Samsonite: Warranty, Shell & Verdict",
   description:
-    "A sourced comparison of Samsonite and Delsey on materials, warranty terms, and which specific lines to consider.",
+    "Samsonite gives most bags a 10-year warranty; Delsey ranges from 2 years to lifetime but uses polycarbonate even on budget lines. Which to buy, line by line.",
   alternates: {
     canonical: "/guides/samsonite-vs-delsey",
   },
