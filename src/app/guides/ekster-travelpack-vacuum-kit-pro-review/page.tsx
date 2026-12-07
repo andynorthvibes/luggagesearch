@@ -5,9 +5,9 @@ import FeaturedProduct from "@/components/FeaturedProduct";
 import { EKSTER_TRAVELPACK } from "@/lib/eksterFeature";
 
 export const metadata: Metadata = {
-  title: "Ekster TravelPack Vacuum Kit Pro Review",
+  title: "Ekster TravelPack Vacuum Kit Pro Review: Worth It?",
   description:
-    "The Ekster TravelPack Vacuum Kit Pro claims up to 70% more packing space -- a Red Dot and iF Design Award winner. Here's what that claim actually means in practice.",
+    "A 27-litre clamshell bag with a USB-C pump that empties it in under a minute. What the 70% more space claim really means, and who the kit is worth it for.",
   alternates: {
     canonical: "/guides/ekster-travelpack-vacuum-kit-pro-review",
   },
